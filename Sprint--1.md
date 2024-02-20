@@ -14,5 +14,5 @@ Ya sea que estés buscando inspiración, información o simplemente una forma di
 
 
 <p align="center">
-  <img src="https://github.com/AgustinESI/spotyrom-frontend/assets/73068658/e70a9d95-ec80-4f62-a601-1394a9501f2e" alt="Image" width="300" height="200" />
+  <img src="https://github.com/AgustinESI/spotyrom-frontend/assets/73068658/e70a9d95-ec80-4f62-a601-1394a9501f2e" alt="Image" width="50%" />
 </p>
