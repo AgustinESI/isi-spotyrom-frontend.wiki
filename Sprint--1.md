@@ -13,6 +13,15 @@ Ya sea que estés buscando inspiración, información o simplemente una forma di
 ## 1.1 Nombre y logo de la compañía
 
 
-<p align="center">
-  <img src="https://github.com/AgustinESI/spotyrom-frontend/assets/73068658/e70a9d95-ec80-4f62-a601-1394a9501f2e" alt="Image" width="50%" />
+<div>
+  <img src="https://github.com/AgustinESI/spotyrom-frontend/assets/73068658/e70a9d95-ec80-4f62-a601-1394a9501f2e" alt="Image" width="25%" align="left" />
+  <p align="justify">La aplicación se llama `SpotyROM` por una combinación de dos elementos clave: `Spoty` y `ROM`.
+
+La aplicación se llama `SpotyROM` por una combinación de dos elementos clave: `Spoty` y `ROM`.
+
+Por un lado `Spoty` es una abreviatura o variación de `Spotify`, que es una plataforma de streaming de música muy popular. Al incluir este término en el nombre, se establece una conexión inmediata con el mundo de la música en línea y la idea de acceso a una amplia gama de canciones y contenido musical.
+
+Y por otro `ROM` que son las iniciales que representa `Repertorio de Música Online`. Esta interpretación enfatiza la amplia gama de música disponible en la plataforma, sugiriendo que SpotyROM es un vasto repertorio de canciones listas para ser exploradas y disfrutadas en línea. La palabra "Repertorio" implica una colección diversa y bien organizada de música, mientras que "Online" destaca la accesibilidad y disponibilidad de la plataforma a través de internet. En conjunto, "Repertorio de Música Online" sugiere un lugar donde los usuarios pueden encontrar todo tipo de música, desde éxitos populares hasta gemas ocultas, todo ello al alcance de sus dedos con solo unos clics.
 </p>
+</div>
+
