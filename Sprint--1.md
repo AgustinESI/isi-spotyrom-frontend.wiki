@@ -98,7 +98,22 @@ Nuestra prioridad número uno es la confiabilidad. No hay nada peor que perderse
 
 # 4. Diagramas de casos de uso <a name="id4"></a>
 
+En el siguiente diagrama de casos de uso, podemos observar algunas de las acciones que el usuario podrá realizar en nuestra aplicación. Este diagrama representa visualmente la interacción entre los actores externos y el sistema, proporcionando una visión clara y concisa de las funcionalidades que nuestra aplicación ofrece.
+
+Cada caso de uso representa un escenario específico en el que un usuario interactúa con el sistema para lograr un objetivo particular. Desde la búsqueda de canciones hasta la reproducción en dispositivos móviles, estos casos de uso abarcan una amplia gama de acciones que permiten a los usuarios disfrutar plenamente de la experiencia musical que ofrecemos.
+
+<p align="center">
+  <img src="https://github.com/AgustinESI/spotyrom-frontend/assets/73068658/b4623b36-a8d4-4d2d-a88e-cb7c14a1f6d6" alt="SpotyROM_cdu drawio" width="50%">
+</p>
+
+
 # 5. TAM & SAM, perfil cliente <a name="id5"></a>
+
+Primero, es crucial comprender el alcance de los usuarios activos de las aplicaciones que planeamos integrar en nuestro servicio. Spotify, como una de las principales plataformas de música en streaming, cuenta actualmente con una impresionante base de 381 millones de usuarios activos. 
+
+Por otro lado tambien debemos definir el `TAM` (Tamaño del Mercado Total) nos permite comprender el mercado potencial interesado en el uso de aplicaciones musicales. Considerando esta combinación, nuestro TAM se estima en alrededor de 300 millones de usuarios, lo que representa un mercado amplio y prometedor. En el caso del `SAM` (Tamaño del Mercado Accesible), también tenemos el mismo número de usuarios.
+
+En última instancia, nuestro servicio está dirigido a todos aquellos que disfrutan de la música, independientemente de su edad o habilidades TIC. Enorgullece ofrecer una experiencia musical inclusiva, diseñada para satisfacer las preferencias de una amplia gama de usuarios.
 
 # 6. Business model canvas, customer journey <a name="id6"></a>
 
