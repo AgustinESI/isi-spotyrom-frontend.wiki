@@ -117,6 +117,9 @@ En última instancia, nuestro servicio está dirigido a todos aquellos que disfr
 
 # 6. Business model canvas, customer journey <a name="id6"></a>
 
+![image](https://github.com/AgustinESI/spotyrom-frontend/assets/73068658/1ff4c428-652e-4c76-8b3f-6f47ae52cd2b)
+
+
 # 7. KPIs & OKRs <a name="id7"></a>
 
 # 7.1. KPI <a name="id7.1"></a>
