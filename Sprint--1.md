@@ -1,5 +1,19 @@
+# Índice
 
-# 1. Introducción
+1. [Introducción](#id1)
+    - 1.1 [Nombre y logo de la compañía](#id1.1)
+    - 1.2 [Explicación base de nuestro proyecto](#id1.2)
+    - 1.3 [Integrantes del equipo y roles tecnológicos](#id1.3)
+2. [Motivación](#id2)
+3. [Objetivos y subobjetivos](#id3)
+4. [Diagramas de casos de uso](#id4)
+5. [TAM & SAM, perfil cliente](#id5)
+6. [Business model canvas, customer journey](#id6)
+7. [KPIs & OKRs](#id2)
+    - 7.1 [KPI](#id7.1)
+    - 7.2 [OKR](#id7.2)
+
+# 1. Introducción <a name="id1"></a>
 
 ¿Alguna vez has tarareado una melodía pegajosa pero no puedes recordar el nombre de la canción o quién la canta? ¿Te has preguntado cuál es la letra exacta de esa canción que te llega al corazón? ¿O tal vez te mueres por ver el último videoclip de tu artista favorito? Si alguna de estas situaciones te resulta familiar, estás en el lugar indicado. Bienvenido a SpotyROM, tu compañero perfecto para explorar el vasto mundo de la música.
 
@@ -10,7 +24,7 @@ Nuestra plataforma no solo te permite descubrir datos fascinantes sobre tus canc
 Ya sea que estés buscando inspiración, información o simplemente una forma divertida de explorar nuevas melodías, SpotyROM está aquí para ti. Disfruta de la música como nunca antes, con una experiencia de búsqueda rápida, fácil y disponible en cualquier dispositivo. Sumérgete en el universo sonoro que tanto amas y deja que SpotyROM te guíe en tu viaje musical.
 
 
-## 1.1 Nombre y logo de la compañía
+## 1.1 Nombre y logo de la compañía <a name="id1.1"></a>
 
 
 <div>
@@ -25,3 +39,71 @@ Y por otro `ROM` que son las iniciales que representa `Repertorio de Música Onl
 </p>
 </div>
 
+## 1.2 Explicación base de nuestro proyecto <a name="id1.2"></a>
+
+El funcionamiento del sistema será el siguiente:
+
+* El usuario introduce en el buscador el nombre de la canción o de un cantante.
+* A continuación el sistema hará una búsqueda consumiendo el servicio web de `Spotify`, la interfaz aparecerá un listado con los 10 primeros resultados de la búsqueda.
+* Se deberá hacer seleccionar un resultado de la lista para visualizar la información.
+* Una vez seleccionada la canción aparecerán datos de la canción:
+  * Mediante el uso de la API `Genius` se mostrarán datos como titulo, cantante/s, fecha, descripción de la canción.
+  * Con el uso de la API de `Youtube` se mostrará el videoclip oficial.
+  * Para conocer la letra de la canción se hace uso del servicio `Lyrics.ovh`.
+  * Finalmente, se genera un código QR mediante la API de `white.qrd.by` que facilita la reproducción de la canción en dispositivos móviles a través de Spotify, permitiendo un acceso rápido y sencillo desde cualquier lugar.
+
+
+En conclusión, el sistema ofrece una experiencia completa y eficiente para los usuarios que buscan información y contenido relacionado con canciones y artistas. Mediante la integración de diferentes servicios web se proporcionan datos precisos, acceso a videoclips, letras de canciones y una forma conveniente de reproducir la música deseada. Con un enfoque en la usabilidad y la accesibilidad, este sistema satisface las necesidades de los amantes de la música, brindando una plataforma intuitiva y funcional para explorar y disfrutar de su música favorita.
+
+## 1.3 Integrantes del equipo y roles tecnológicos <a name="id1.3"></a>
+
+**Agustín Sánchez Martín**, como desarrollador `full stack`, lidera el diseño, desarrollo y mantenimiento del sistema, abarcando tanto el frontend como el backend. Su rol incluye la creación de interfaces intuitivas, la implementación de la lógica de negocio y la garantía de un funcionamiento óptimo del sistema a lo largo del tiempo.
+
+# 2. Motivación <a name="id2"></a>
+
+En el vasto mundo de la música, cada canción es un universo por descubrir, una historia por contar. En nuestro viaje para llevar esta experiencia directamente a tus manos, nos hemos comprometido a crear un servicio que no solo te conecte con tus canciones favoritas, sino que también te sumerja en su mundo de manera más profunda y significativa.
+
+Imagina un lugar donde, con solo unas pocas pulsaciones en tu teclado, puedas abrir las puertas a un vasto océano de música. Donde cada búsqueda te lleve a un viaje de descubrimiento, con los diez primeros resultados esperando para ser explorados. Este es el poder que queremos poner en tus manos.
+
+Pero no nos detenemos ahí. Creemos en la importancia de comprender la historia detrás de cada canción, de conocer a los artistas que las crearon y el contexto en el que nacieron. Por eso, hemos integrado las mejores herramientas, como la API de Genius, para brindarte una visión más profunda de cada obra maestra musical que encuentres.
+
+Y qué sería de una canción sin su vídeo musical, su visualización perfecta que complementa y enriquece la experiencia auditiva. Con la API de YouTube, te traemos directamente a la pantalla de tu dispositivo el videoclip oficial de cada canción, para que puedas ver y sentir la música en toda su gloria.
+
+Pero no nos olvidamos de la esencia misma de la música: las letras que nos conmueven, que nos inspiran, que nos hacen sentir. Con el servicio Lyrics.ovh, te proporcionamos las letras de cada canción, para que puedas sumergirte en sus palabras y encontrar un significado más profundo en cada verso.
+
+Y finalmente, para llevar esta experiencia más allá de tu pantalla, hemos creado un puente directo a tu dispositivo móvil. Con la generación instantánea de códigos QR a través de la API de white.qrd.by, te ofrecemos un acceso rápido y sencillo a cada canción, para que puedas disfrutar de tu música favorita dondequiera que vayas.
+
+En resumen, estamos aquí para llevarte en un viaje a través de la música, para conectar más profundamente contigo y con las canciones que amas. Este servicio es más que una herramienta: es un compañero de viaje en tu búsqueda de la melodía perfecta, el ritmo perfecto y la experiencia perfecta. Únete a nosotros en este viaje, y juntos, exploremos el mundo de la música de una manera que nunca antes habías imaginado.
+
+
+# 3. Objetivos y subobjetivos <a name="id3"></a>
+
+## **Objetivos del Sistema:**
+
+Hacer que sea super fácil para la gente encontrar y disfrutar de su música favorita. ¡Que la música esté al alcance de todos, ya sea el vídeo, la letra o la reproducción en el móvil!
+
+## **Subobjetivos:**
+
+### **1. Hacer que sea fácil de usar:**
+
+Que la página sea tan fácil de usar que ni siquiera se requiera de un manual. Queremos que los usuarios puedan navegar por nuestra plataforma con la misma facilidad con la que tararean su canción favorita.
+
+### **2. Que todo el mundo pueda usarlo:**
+
+Queremos que nuestra plataforma sea inclusiva y accesible para todos. Desde los jóvenes que usan sus teléfonos hasta los mayores que prefieren su ordenador de escritorio, ¡todos deberían poder acceder a su música sin problemas!
+
+### **3. Que sea super fiable:**
+
+Nuestra prioridad número uno es la confiabilidad. No hay nada peor que perderse la canción favorita porque la plataforma está caída. Nos comprometemos a mantener nuestro servicio funcionando sin problemas, 24/7, para que nuestros usuarios nunca tengan que perderse ni una nota de su música. Y, por supuesto, nos aseguraremos de que toda la información y datos de nuestros usuarios estén seguros y protegidos en todo momento.
+
+# 4. Diagramas de casos de uso <a name="id4"></a>
+
+# 5. TAM & SAM, perfil cliente <a name="id5"></a>
+
+# 6. Business model canvas, customer journey <a name="id6"></a>
+
+# 7. KPIs & OKRs <a name="id7"></a>
+
+# 7.1. KPI <a name="id7.1"></a>
+
+# 7.2. OKR <a name="id7.2"></a>
