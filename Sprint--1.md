@@ -24,6 +24,13 @@ Nuestra plataforma no solo te permite descubrir datos fascinantes sobre tus canc
 Ya sea que estés buscando inspiración, información o simplemente una forma divertida de explorar nuevas melodías, SpotyROM está aquí para ti. Disfruta de la música como nunca antes, con una experiencia de búsqueda rápida, fácil y disponible en cualquier dispositivo. Sumérgete en el universo sonoro que tanto amas y deja que SpotyROM te guíe en tu viaje musical.
 
 
+<p align="center">
+  <img src="https://github.com/AgustinESI/spotyrom-frontend/assets/73068658/d05fdf07-ef33-404a-8bf2-211599566927" alt="SpotyROM Ejemplo" width="50%">
+</p>
+
+
+
+
 ## 1.1 Nombre y logo de la compañía <a name="id1.1"></a>
 
 
