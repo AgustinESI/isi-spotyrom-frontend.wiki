@@ -119,9 +119,52 @@ En última instancia, nuestro servicio está dirigido a todos aquellos que disfr
 
 ![image](https://github.com/AgustinESI/spotyrom-frontend/assets/73068658/1ff4c428-652e-4c76-8b3f-6f47ae52cd2b)
 
+Por otro lado el `Customer Journey` esta compuesta por 4 fases:
+
+<p align="center">
+  <img src="https://github.com/AgustinESI/spotyrom-frontend/assets/73068658/b9b7225c-ac20-4dd8-8de7-65c347db3e14" alt="Customer Journey" width="50%">
+</p>
+
+
+* **Descubrimiento**, Mediante una cuenta profesional en cada una de las redes sociales y mediante posicionamiento `SEM`; se refiere a estrategias de marketing digital para aumentar la visibilidad en buscadores mediante anuncios pagados.
+* **Consideración**, Al ingresar a la aplicación, se le presentará de manera clara qué encontrará y qué acciones podrá llevar a cabo. Además, se le informará sobre los beneficios y ventajas que ofrece pagando por la versión premium del software.
+* **Comprar** La principal diferencia entre los usuarios normales y los premiun es la visualización de anuncios, aquellos que paguen tendrán una interfaz libre de publicidad.
+* **Retención**, para facilitar la retención se propone tanto registro mediante el propio sistema como por Google, a través de la verificación que proponen.
+* **Recomendación**, El cliente podrá explorar características ofrecidas y compartir mediante comentarios positivos hacía el servicio. De ésta forma obtendrán beneficios sobre la plataforma y la oportunidad de obtener prueba gratuitas de la herramienta.
 
 # 7. KPIs & OKRs <a name="id7"></a>
 
 # 7.1. KPI <a name="id7.1"></a>
 
+Con el fin de medir el rendimiento de la aplicación se define un listado de KPIs (Key Performance Indicators):
+
+1. **Número de búsquedas realizadas:** Para medir la cantidad de veces que los usuarios utilizan el buscador de la aplicación.
+2. **Tasa de conversión de búsquedas a reproducciones:** Calcula el porcentaje de búsquedas que resultan en la reproducción de una canción.
+3. **Número de reproducciones por canción:** Registra cuántas veces se reproduce cada canción dentro de la aplicación.
+4. **Tasa de interacción con la información de la canción:** Mide cuántos usuarios seleccionan un resultado de búsqueda para ver la información detallada de una canción.
+5. **Tiempo promedio de visualización del videoclip:** Calcula la duración media que los usuarios pasan viendo el videoclip oficial de una canción.
+6. **Número de visitas a la letra de la canción:** Registra cuántas veces los usuarios acceden scroll hasta la parte inferior para visualizar la letra de una canción.
+7. **Número de códigos QR generados:** Mide la cantidad de códigos QR creados para facilitar la reproducción de canciones en dispositivos móviles.
+8. **Tasa de conversión de códigos QR a reproducciones:** Calcula el porcentaje de códigos QR escaneados que resultan en la reproducción de una canción en Spotify.
+
 # 7.2. OKR <a name="id7.2"></a>
+
+En contraposición OKR nos define como llegar a cumplir los objetivos de la aplicación, para ello se define la siguiente lista:
+
+### Objetivo 1: Mejorar la experiencia del usuario en la búsqueda y reproducción de canciones
+
+- **Resultado clave 1:** Aumentar el número de búsquedas realizadas en un 20% respecto al trimestre anterior.
+- **Resultado clave 2:** Mejorar la tasa de conversión de búsquedas a reproducciones en un 15%.
+- **Resultado clave 3:** Incrementar el tiempo promedio de visualización del videoclip en un 10%.
+
+### Objetivo 2: Optimizar el acceso a información detallada de las canciones
+
+- **Resultado clave 1:** Aumentar en un 25% la tasa de interacción con la información detallada de las canciones.
+- **Resultado clave 2:** Incrementar en un 20% el número de visitas a la letra de las canciones.
+- **Resultado clave 3:** Mejorar la tasa de conversión de visitas a reproducciones de canciones en un 10%.
+
+### Objetivo 3: Facilitar la reproducción de canciones en dispositivos móviles mediante códigos QR
+
+- **Resultado clave 1:** Generar un 30% más de códigos QR para facilitar la reproducción de canciones.
+- **Resultado clave 2:** Aumentar en un 20% la tasa de conversión de códigos QR escaneados a reproducciones de canciones.
+- **Resultado clave 3:** Mejorar la experiencia del usuario al reproducir canciones a través de códigos QR en un 15%.
