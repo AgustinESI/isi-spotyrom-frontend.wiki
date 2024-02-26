@@ -9,9 +9,10 @@
 4. [Diagramas de casos de uso](#id4)
 5. [TAM & SAM, perfil cliente](#id5)
 6. [Business model canvas, customer journey](#id6)
-7. [KPIs & OKRs](#id2)
+7. [KPIs & OKRs](#id7)
     - 7.1 [KPI](#id7.1)
     - 7.2 [OKR](#id7.2)
+8. [Repositorio](#id8)
 
 # 1. Introducción <a name="id1"></a>
 
@@ -35,7 +36,7 @@ Ya sea que estés buscando inspiración, información o simplemente una forma di
 
 
 <div>
-  <img src="https://github.com/AgustinESI/spotyrom-frontend/assets/73068658/e70a9d95-ec80-4f62-a601-1394a9501f2e" alt="Image" width="25%" align="left" />
+  <img src="https://github.com/AgustinESI/spotyrom-frontend/assets/73068658/7213f87e-7626-49ff-a004-7aa5c5090bbe" alt="Image" width="25%" align="left" />
   <p align="justify">La aplicación se llama `SpotyROM` por una combinación de dos elementos clave: `Spoty` y `ROM`.
 
 La aplicación se llama `SpotyROM` por una combinación de dos elementos clave: `Spoty` y `ROM`.
@@ -175,3 +176,7 @@ En contraposición OKR nos define como llegar a cumplir los objetivos de la apli
 - **Resultado clave 1:** Generar un 30% más de códigos QR para facilitar la reproducción de canciones.
 - **Resultado clave 2:** Aumentar en un 20% la tasa de conversión de códigos QR escaneados a reproducciones de canciones.
 - **Resultado clave 3:** Mejorar la experiencia del usuario al reproducir canciones a través de códigos QR en un 15%.
+
+# 8. Repositorio<a name="id8"></a>
+
+Para mas información y visualización del código se recomienda revisar el [repositorio](https://github.com/AgustinESI/spotyrom-frontend) de github
