@@ -4,5 +4,5 @@
 * [Sprint 2][sprint2]
 
 [Home]: https://github.com/AgustinESI/isi-spotyrom-frontend/wiki
-[sprint1]: https://github.com/myproject/wiki/Technical-documentation
-[sprint2]: https://github.com/myproject/wiki/User-manual
+[sprint1]: https://github.com/AgustinESI/isi-spotyrom-frontend/wiki/Sprint-1
+[sprint2]: https://github.com/AgustinESI/isi-spotyrom-frontend/wiki/Sprint-2
