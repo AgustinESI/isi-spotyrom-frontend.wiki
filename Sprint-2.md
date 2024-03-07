@@ -1,11 +1,16 @@
 1. [Introducción](#id1)
-2. [Tecnologías y diagramas ](#id2)
+2. [Arquitectura](#id2)
+3. [Tecnologías](#id3)
+4. [Interfaces y estructuras de datos](#id4)
+5. [Prototipos/Test tecnologías individuales](#id6)
+6. [ Mockup de GUI y user experience](#id6)
+
 
 # 1. Introducción <a name="id1"></a>
 
 En el siguiente Sprint se realizan las primeras aproximaciones del sistema comentado anteriormente. 
 
-# 2. Tecnologías y diagramas <a name="id1"></a>
+# 2. Arquitectura <a name="id1"></a>
 
 En la aplicación SpotyROM solo es necesario almacenamiento de los usuarios. Todos aquellos que paguen la versión premium tendrán una interfaz limpia y sin molestos anuncios. El pago también ayuda al desarrollador al mantenimiento del sistema. Es por esto que el sistema esta basado en el siguiente diagrama de clases:
 
@@ -16,6 +21,19 @@ En la aplicación SpotyROM solo es necesario almacenamiento de los usuarios. Tod
 | *Diagrama de clases* |
 
 </div>
+
+# 3. Tecnologías <a name="id1"></a>
+
+Las tecnologías usadas para el desarrollo del proyecto son:
+* **app.diagrams.net**, para el desarrollo de vía [web](https://app.diagrams.net/) de diagramas.
+* **Visual Studio Code**, este IDE ha sido empleado para la programación por completo del sistema.
+* **Postman**, para las pruebas de todos las APIS, empleadas en nuestro sistema.
+
+# 4. Interfaces y estructuras de datos <a name="id1"></a>
+# 5. Prototipos/Test tecnologías individuales <a name="id1"></a>
+# 6. Mockup de GUI y user experience <a name="id1"></a>
+
+
 
 La elección de utilizar Firebase para la implementación de la base de datos a través del módulo de Authentication es una decisión estratégica inteligente por varias razones:
 
