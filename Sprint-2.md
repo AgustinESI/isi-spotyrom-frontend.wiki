@@ -1,1 +1,51 @@
-as
+1. [Introducción](#id1)
+2. [Tecnologías y diagramas ](#id2)
+
+# 1. Introducción <a name="id1"></a>
+
+En el siguiente Sprint se realizan las primeras aproximaciones del sistema comentado anteriormente. 
+
+# 1. Tecnologías y diagramas <a name="id1"></a>
+
+En la aplicación SpotyROM solo es necesario almacenamiento de los usuarios. Todos aquellos que paguen la versión premium tendrán una interfaz limpia y sin molestos anuncios. El pago también ayuda al desarrollador al mantenimiento del sistema. Es por esto que el sistema esta basado en el siguiente diagrama de clases:
+
+<div style="margin: 0 auto;" align="center">
+
+| <p align="center"><img src="https://github.com/AgustinESI/isi-spotyrom-frontend/assets/73068658/197a7dac-c777-4bc1-bcb6-0b80bd4b09c7" width="230" height="488"/></p> |
+|:--:|
+| *Diagrama de clases* |
+
+</div>
+
+La elección de utilizar Firebase para la implementación de la base de datos a través del módulo de Authentication es una decisión estratégica inteligente por varias razones:
+
+1. **Facilidad de uso**: Firebase ofrece una interfaz intuitiva y fácil de usar para configurar la autenticación de usuarios. Esto permite a los desarrolladores implementar rápidamente un sistema de inicio de sesión seguro sin tener que preocuparse por la complejidad de la gestión de usuarios y contraseñas.
+
+2. **Seguridad integrada**: Firebase proporciona medidas de seguridad integradas para proteger los datos del usuario, incluido el cifrado de extremo a extremo y la protección contra ataques de fuerza bruta. Esto garantiza que la información personal de los usuarios esté protegida de manera efectiva.
+
+3. **Escalabilidad**: Firebase está diseñado para escalar fácilmente, lo que significa que puede manejar un gran volumen de usuarios y datos sin comprometer el rendimiento. Esto es especialmente importante para aplicaciones en crecimiento que esperan una alta demanda de usuarios.
+
+4. **Compatibilidad multiplataforma**: Firebase es compatible con una amplia variedad de plataformas, incluidas aplicaciones web, móviles y de escritorio. Esto permite a los desarrolladores crear una experiencia de usuario coherente en diferentes dispositivos y sistemas operativos.
+
+5. **Funcionalidades adicionales**: Además de la autenticación, Firebase ofrece una amplia gama de servicios complementarios, como bases de datos en tiempo real, almacenamiento en la nube, análisis de usuarios y notificaciones push. Esto facilita la integración de características adicionales en la aplicación sin tener que recurrir a múltiples proveedores.
+
+A nivel general las tecnologías usadas en el sistema son la integración de 6, todas ellas comentadas en el [Sprint 1](https://github.com/AgustinESI/isi-spotyrom-frontend/wiki/Sprint--1#12-explicaci%C3%B3n-base-de-nuestro-proyecto-)
+* `Genius`.
+* `Spotify`.
+* `Youtube`.
+* `Lyrics.ovh`.
+* `white.qrd.by`.
+* `Firebase`.
+
+La implementación que se hace de todas ellas es la siguiente:
+
+
+<div style="margin: 0 auto;" align="center">
+
+| <p align="center"><img src="https://github.com/AgustinESI/isi-spotyrom-frontend/assets/73068658/c892b57b-dc35-4d1b-9f0f-45ba9d788281" width="2671" height="300"/></p> |
+|:--:|
+| *Diagrama Arquitectura* |
+
+</div>
+
+
