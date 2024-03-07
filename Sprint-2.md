@@ -5,7 +5,7 @@
 
 En el siguiente Sprint se realizan las primeras aproximaciones del sistema comentado anteriormente. 
 
-# 1. Tecnologías y diagramas <a name="id1"></a>
+# 2. Tecnologías y diagramas <a name="id1"></a>
 
 En la aplicación SpotyROM solo es necesario almacenamiento de los usuarios. Todos aquellos que paguen la versión premium tendrán una interfaz limpia y sin molestos anuncios. El pago también ayuda al desarrollador al mantenimiento del sistema. Es por esto que el sistema esta basado en el siguiente diagrama de clases:
 
@@ -42,10 +42,13 @@ La implementación que se hace de todas ellas es la siguiente:
 
 <div style="margin: 0 auto;" align="center">
 
-| <p align="center"><img src="https://github.com/AgustinESI/isi-spotyrom-frontend/assets/73068658/c892b57b-dc35-4d1b-9f0f-45ba9d788281" width="2671" height="300"/></p> |
+| <p align="center"><img src="https://github.com/AgustinESI/isi-spotyrom-frontend/assets/73068658/c892b57b-dc35-4d1b-9f0f-45ba9d788281" width="2000" height="300"/></p> |
 |:--:|
 | *Diagrama Arquitectura* |
 
 </div>
+
+Todas las pruebas y primeras aproximaciones se han hecho utilizando la herramienta de Postman. Se adjuntan las [colecciones](https://github.com/AgustinESI/isi-spotyrom-frontend/files/14526417/colecciones_postman.zip)  de todas las llamadas de ejemplo, dentro de cada colección en el apartado de variables aparecen todas las claves necesarias.
+
 
 
