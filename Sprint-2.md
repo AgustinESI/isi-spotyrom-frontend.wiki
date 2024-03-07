@@ -28,6 +28,8 @@ Las tecnologías usadas para el desarrollo del proyecto son:
 * **app.diagrams.net**, para el desarrollo de vía [web](https://app.diagrams.net/) de diagramas.
 * **Visual Studio Code**, este IDE ha sido empleado para la programación por completo del sistema.
 * **Postman**, para las pruebas de todos las APIS, empleadas en nuestro sistema.
+* **Angular**, como framework de desarrollo de aplicaciones web.
+* **Firebase**, para la implementación de la base de datos a través del módulo de Authentication
 
 # 4. Interfaces y estructuras de datos <a name="id1"></a>
 # 5. Prototipos/Test tecnologías individuales <a name="id1"></a>
