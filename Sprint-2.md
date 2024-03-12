@@ -2,15 +2,14 @@
 2. [Arquitectura](#id2)
 3. [Tecnologías](#id3)
 4. [Interfaces y estructuras de datos](#id4)
-5. [Prototipos/Test tecnologías individuales](#id6)
-6. [ Mockup de GUI y user experience](#id6)
+5. [ Mockup de GUI y user experience](#id5)
 
 
 # 1. Introducción <a name="id1"></a>
 
 En el siguiente Sprint se realizan las primeras aproximaciones del sistema comentado anteriormente. 
 
-# 2. Arquitectura <a name="id1"></a>
+# 2. Arquitectura <a name="id2"></a>
 
 En la aplicación SpotyROM solo es necesario almacenamiento de los usuarios. Todos aquellos que paguen la versión premium tendrán una interfaz limpia y sin molestos anuncios. El pago también ayuda al desarrollador al mantenimiento del sistema. Es por esto que el sistema esta basado en el siguiente diagrama de clases:
 
@@ -22,7 +21,7 @@ En la aplicación SpotyROM solo es necesario almacenamiento de los usuarios. Tod
 
 </div>
 
-# 3. Tecnologías <a name="id1"></a>
+# 3. Tecnologías <a name="id3"></a>
 
 Las tecnologías usadas para el desarrollo del proyecto son:
 * **app.diagrams.net**, para el desarrollo de vía [web](https://app.diagrams.net/) de diagramas.
@@ -31,11 +30,7 @@ Las tecnologías usadas para el desarrollo del proyecto son:
 * **Angular**, como framework de desarrollo de aplicaciones web.
 * **Firebase**, para la implementación de la base de datos a través del módulo de Authentication
 
-# 4. Interfaces y estructuras de datos <a name="id1"></a>
-# 5. Prototipos/Test tecnologías individuales <a name="id1"></a>
-# 6. Mockup de GUI y user experience <a name="id1"></a>
-
-
+# 4. Interfaces y estructuras de datos <a name="id4"></a>
 
 La elección de utilizar Firebase para la implementación de la base de datos a través del módulo de Authentication es una decisión estratégica inteligente por varias razones:
 
@@ -70,5 +65,24 @@ La implementación que se hace de todas ellas es la siguiente:
 
 Todas las pruebas y primeras aproximaciones se han hecho utilizando la herramienta de Postman. Se adjuntan las [colecciones](https://github.com/AgustinESI/isi-spotyrom-frontend/files/14526417/colecciones_postman.zip)  de todas las llamadas de ejemplo, dentro de cada colección en el apartado de variables aparecen todas las claves necesarias.
 
+# 5. Mockup de GUI y user experience <a name="id5"></a>
+
+Una primera aproximación del sistema es el siguiente:
+
+- En la parte superior se encontrará la publicidad (en caso de usuario no premium).
+- A continuación un buscador, según el usuario escriba caracteres en el campo de texto, la aplicación hará la búsqueda en todo el conjunto de sistemas mencionados anteriormente.
+- En la parte central:
+  - En la izquierda se mostrarán los resultados de la búsqueda, una vez se haga click sobre uno de los resultados se realizarán la búsqueda y generación de la canción seleccionada.
+  - En la derecha, se muestra la información de la canción, artistas, fecha, una descripción de la canción, una texto descriptivo en caso en el que la canción tenga contenido explicito, un reproductor de 30 segundos de la canción, una imagen con el código QR para el escaneo y asi poder escuchar la canción desde la aplicación Spotify en el teléfono y por último el video clip en YouTube.
+  - En la parte inferior se muestra la letra de la canción.
+
+
+<div style="margin: 0 auto;" align="center">
+
+| <p align="center"><img src="https://github.com/AgustinESI/isi-spotyrom-frontend/assets/73068658/14464dd7-b7a8-4703-93b7-3ea4543a7b0f" width="900" height="1080"/></p> |
+|:--:|
+| *MockUp de SpotyROM* |
+
+</div>
 
 
