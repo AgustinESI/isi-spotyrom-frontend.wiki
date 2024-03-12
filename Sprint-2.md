@@ -79,7 +79,7 @@ Una primera aproximación del sistema es el siguiente:
 
 <div style="margin: 0 auto;" align="center">
 
-| <p align="center"><img src="https://github.com/AgustinESI/isi-spotyrom-frontend/assets/73068658/14464dd7-b7a8-4703-93b7-3ea4543a7b0f" width="900" height="1080"/></p> |
+| <p align="center"><img src="https://github.com/AgustinESI/isi-spotyrom-frontend/assets/73068658/14464dd7-b7a8-4703-93b7-3ea4543a7b0f" width="637" height="783"/></p> |
 |:--:|
 | *MockUp de SpotyROM* |
 
