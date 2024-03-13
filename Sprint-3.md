@@ -57,6 +57,16 @@ Como se observa en la parte inferior registrándose en la plataforma SpotyROM se
 </div>
 
 ## 5. Home <a name="id5"></a>
+
+
+<div style="margin: 0 auto;" align="center">
+
+| <p align="center"><img src="https://github.com/AgustinESI/isi-spotyrom-frontend/assets/73068658/d2741af1-7d85-4b1c-9079-f6d32a917213"/></p> |
+|:--:|
+| *Registar un usuario en la plataforma* |
+
+</div>
+
 ## 6. About<a name="id6"></a>
 
 
