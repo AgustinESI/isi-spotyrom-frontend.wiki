@@ -58,12 +58,34 @@ Como se observa en la parte inferior registrándose en la plataforma SpotyROM se
 
 ## 5. Home <a name="id5"></a>
 
+La pantalla principal o home esta compuesta de los siguientes apartados:
+
+1. Banner de publicidad, en caso de estar logeado como usuario premium, el banner no es visible.
+2. Campo de texto de búsqueda.
+3. Bloque de resultados de búsquedas.
+4. Canción.
+6. Descripción de la canción. (Nombre, Fecha, Listado de artistas, Descripción de la canción).
+7. Reproductor de música, con la capacidad de reproducir unos 30 segundos de la canción.
+8. 
 
 <div style="margin: 0 auto;" align="center">
 
-| <p align="center"><img src="https://github.com/AgustinESI/isi-spotyrom-frontend/assets/73068658/d2741af1-7d85-4b1c-9079-f6d32a917213"/></p> |
+| <p align="center"><img src="https://github.com/AgustinESI/isi-spotyrom-frontend/assets/73068658/fcf138fd-dbfb-431d-aeb3-032f8a92022d"/></p> |
 |:--:|
-| *Registar un usuario en la plataforma* |
+| *Descripción de la página Home* |
+
+</div>
+
+
+El flujo principal de la aplicación se divide en los siguientes pasos:
+1. Introducir el nombre del cantante o canción de la que se pretenda obtener información el campo del buscador. Según el usuario introduzca caracteres se irá realizando la búsqueda.
+2. A continuación en la parte de la izquierda en el bloque de `Resultados búsqueda` aparecen los resultados. Haciendo click sobre uno de los resultados de la búsqueda, en el lado derecho aparece la información de la canción.
+
+<div style="margin: 0 auto;" align="center">
+
+| <p align="center"><img src="https://github.com/AgustinESI/isi-spotyrom-frontend/assets/73068658/b119b2e2-47f6-46e2-a7af-499d5ed2cec9"/></p> |
+|:--:|
+| *Flujo de funcionamiento, página Home* |
 
 </div>
 
