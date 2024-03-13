@@ -6,18 +6,57 @@
 3. [Login de la aplicación](#id3)
 4. [Registro en la aplicación](#id4)
 5. [Home](#id5)
-    - 5.1 [Buscar canción](#id5.1)
-    - 5.2 [Previsualizar videoclip](#id5.2)
-    - 5.3 [Escuchar adelanto de la canción](#id5.3)
-    - 5.4 [Escanear código QR](#id5.4)
-
+6. [About](#id6)
 
 ## 1. Introducción. <a name="id1"></a>
+
+
+Este manual detalla cómo hacer uso de la aplicación WEB de `SpotyROM`, es mucho más que un simple buscador de canciones. Es una herramienta poderosa que te brinda acceso instantáneo a información detallada sobre cualquier pista musical, artista o álbum que desees.
+
 ## 2. Inicio. <a name="id2"></a>
+
+Para acceder a la aplicación es necesario disponer de acceso a Internet y, mediante el uso de un navegador (Chrome, Mozilla, Internet Explorer…) cargar la URL:
+
+
 ## 3. Login de la aplicación. <a name="id3"></a>
+
+Para poder hacer Login en el sistema en primer lugar antes se debe estar registrado en el sistema SpotyROM. Los pasos para hacer Login son:
+1. En el campo `Email` se debe introducir el correo electrónico con el que fue registrado el usuario en el sistema.
+2. En el campo `Password` se debe introducir la contraseña con el que fue registrado el usuario en el sistema.
+3. Seleccionando el checkbox `Remember Me` la sesión se guardará en el navegador, de tal modo que si se cierra al navegador al volver a abrirlo, la cuenta seguirá logeada.
+4. Click sobre el botón `Log In`, tras un pequeño periodo de tiempo el usuario es dirigido a la pestaña principal con las ventajas de ser usuario Premium (Interfaz clara y precisa sin anuncios.)
+
+En caso de no estar registrados en el sistema se da la posibilidad de llegar a la página de Autenticación tanto por el menú superior haciendo click sobre el enlace `Authenticate` como sobre el botón `Sign Up For SpotyROM`.
+
+<div style="margin: 0 auto;" align="center">
+
+| <p align="center"><img src="https://github.com/AgustinESI/isi-spotyrom-frontend/assets/73068658/047eb402-416e-4046-861e-7e5307512527"/></p> |
+|:--:|
+| *Login* |
+
+</div>
+
 ## 4. Registro en la aplicación. <a name="id4"></a>
+
+Para registrarse en SpotyROM se debe hacer con una cuenta de correo electrónica válida. Los pasos a seguir son:
+
+1. En el campo `Username` se debe introducir el nombre de usuario con el que será reconocido en el sistema.
+2. En el campo `Email` se debe introducir el correo electrónico válido.
+3. En el campo `Password` se debe introducir la contraseña que se quiere utilizar para futuros accesos al sistema. La clave debe ser repetida en el segundo campo de contraseña. Ambas deben ser iguales y de un tamaño máximo de 6 dígitos.
+4. Seleccionando el checkbox `Remember Me` la sesión se guardará en el navegador, de tal modo que si se cierra al navegador al volver a abrirlo, la cuenta seguirá logeada.
+5. Haciendo click sobre el botón `Sign In`, tras un pequeño periodo de tiempo el usuario es dirigido a la pestaña principal con las ventajas de ser usuario Premium (Interfaz clara y precisa sin anuncios.).
+
+Como se observa en la parte inferior registrándose en la plataforma SpotyROM se aceptan los Términos, Condiciones y Políticas de privacidad del sistema.
+
+<div style="margin: 0 auto;" align="center">
+
+| <p align="center"><img src="https://github.com/AgustinESI/isi-spotyrom-frontend/assets/73068658/d7c7a4ce-dd2c-44c3-ad3f-def731c1cdae"/></p> |
+|:--:|
+| *Registar un usuario en la plataforma* |
+
+</div>
+
 ## 5. Home <a name="id5"></a>
-### 5.1. Buscar canción.
-### 5.2. Previsualizar videoclip.
-### 5.3. Escuchar adelanto de la canción.
-### 5.4. Escanear código QR.
+## 6. About<a name="id6"></a>
+
+
