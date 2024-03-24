@@ -95,3 +95,13 @@ El flujo principal de la aplicación se divide en los siguientes pasos:
 ## 6. About<a name="id6"></a>
 
 
+La página web del manual de usuario proporciona una visión detallada de los sistemas integrados en la aplicación, destacando su funcionalidad. Además, presenta un resumen de las fechas y actividades planificadas en cada sprint del desarrollo, delineando las tareas asignadas y sus objetivos específicos. Este recurso sirve como guía integral para comprender el proceso de desarrollo y la estructura de la aplicación, facilitando una experiencia de usuario más informada y fluida.
+
+
+<div style="margin: 0 auto;" align="center">
+
+| <p align="center"><img src="https://github.com/AgustinESI/isi-spotyrom-frontend/assets/73068658/8d848dc8-3762-4ca0-9e3f-c8a3d212f6b7"/></p> |
+|:--:|
+| *Pagina About* |
+
+</div>
