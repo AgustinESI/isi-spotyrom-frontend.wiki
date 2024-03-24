@@ -64,9 +64,12 @@ La pantalla principal o home esta compuesta de los siguientes apartados:
 2. Campo de texto de búsqueda.
 3. Bloque de resultados de búsquedas.
 4. Canción.
+5.
 6. Descripción de la canción. (Nombre, Fecha, Listado de artistas, Descripción de la canción).
 7. Reproductor de música, con la capacidad de reproducir unos 30 segundos de la canción.
-8. 
+8. Código QR, para escuchar la canción directamente desde un dispositivo móvil.
+9. Previsualización del videoclip oficial directamente desde YouTube.
+10. Letra de la canción seleccionada.
 
 <div style="margin: 0 auto;" align="center">
 
