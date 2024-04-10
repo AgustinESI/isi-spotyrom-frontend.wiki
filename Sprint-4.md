@@ -82,7 +82,7 @@ Las capacidades tecnológicas necesarias para este proyecto incluyen la gestión
 
 ## Viabilidad económica
 
-Con el desarrollo de este servicio no se pretende obtener grandes montantes de dinero si no generar un beneficio de forma pasiva mediante alguna subscripción por algún cliente y por la integración de los anuncios.
+Con el desarrollo de este servicio no se pretende obtener grandes montantes de dinero si no generar un beneficio de forma pasiva mediante alguna subscripción por algún cliente y por la integración de los anuncios (`Google AdSense`).
 
 Se estiman los siguientes datos económicos:
 
