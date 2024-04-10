@@ -37,9 +37,29 @@ Por otro lado se crea el archivo [.dockerignore](https://github.com/AgustinESI/i
 
 ## :warning: Generación de la imagen :warning:
 
+Desde el [README.md](https://github.com/AgustinESI/isi-spotyrom-frontend/blob/main/README.md) del proyecto también se pueden seguir los pasos.
 
+Se pueden crear de dos formas diferentes:
+* Crear imagen desde `Visual Studio`
+  1. Instalar la [extensión](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker) de Docker para `Visual Studio`.
+  2. Una vez instalado abrir el fichero `Dockerfile` y hacer click derecho.
+  3. Hacer click en `Build Image` y a continuación pulsar intro cuando aparezca la alerta en la parte superior.
+
+* Por otro lado se puede generar la imagen por línea de comando, abriendo una terminal y ejecutando el siguiente comando 
+
+```
+    docker build --pull --rm -f "Dockerfile" -t spotyrom:latest "." 
+```
 
 ## :warning: Ejecución del servicio :warning:
+
+Desde el [README.md](https://github.com/AgustinESI/isi-spotyrom-frontend/blob/main/README.md) del proyecto también se pueden seguir los pasos.
+
+Una vez que tenemos creada la imagen para correr el servicio se debe abrir una terminal y ejecutar el siguiente comando:
+
+```
+  docker run -p 4200:4200 spotyrom   
+```
 
 
 # Análisis de Viabilidad
