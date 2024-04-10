@@ -10,11 +10,11 @@ En el apartado de Viabilidad Técnica, es crucial evaluar si la tecnología y lo
 El proyecto requiere una plataforma tecnológica capaz de integrar diferentes servicios gratuitos y proporcionar funcionalidades de búsqueda de canciones, letras, videoclips, información sobre artistas y fechas de lanzamiento. Para cumplir con estos requisitos, hemos seleccionado `Angular` como framework de desarrollo front-end y `Firebase` como plataforma de backend y base de datos en tiempo real.
 
 ### Experiencia disponible
-El equipo cuenta con experiencia sólida en el desarrollo web utilizando Angular y la integración de servicios basados en la nube. Se ha trabajado en proyectos similares anteriormente, lo que nos proporciona un conocimiento profundo de las mejores prácticas y los desafíos potenciales asociados con la implementación de este tipo de aplicaciones.
+El equipo cuenta con experiencia sólida en el desarrollo web utilizando `Angular` y la integración de servicios basados en la nube. Se ha trabajado en proyectos similares anteriormente, lo que nos proporciona un conocimiento profundo de las mejores prácticas y los desafíos potenciales asociados con la implementación de este tipo de aplicaciones.
 En éste caso la integración de `Firebase` es básicamente la de integrar otra API-Rest más por lo tanto no supone una complejidad significante en contraposición de `Angular`.
 
 ### Capacidades Tecnológicas
-Las capacidades tecnológicas necesarias para este proyecto incluyen la gestión de bases de datos en tiempo real, la autenticación de usuarios, el almacenamiento de archivos multimedia y la optimización del rendimiento de la aplicación web. Firebase proporciona todas estas funcionalidades de forma nativa, lo que simplifica considerablemente el desarrollo y la implementación del proyecto.
+Las capacidades tecnológicas necesarias para este proyecto incluyen la gestión de bases de datos en tiempo real, la autenticación de usuarios, el almacenamiento de archivos multimedia y la optimización del rendimiento de la aplicación web. `Firebase` proporciona todas estas funcionalidades de forma nativa, lo que simplifica considerablemente el desarrollo y la implementación del proyecto.
 
 ## Viabilidad económica
 
@@ -43,7 +43,7 @@ Sin tener en cuenta la mano de obra ya que es un proyecto personal a pequeña es
 ## Viabilidad Jurídica
 
 ### Marco Legal:
-Antes de proceder con el desarrollo y la implementación del proyecto, es crucial evaluar su viabilidad jurídica dentro del marco legal existente. Para nuestro proyecto de Angular con Firebase, es necesario revisar las leyes y regulaciones relacionadas con la protección de datos, la propiedad intelectual y el cumplimiento de las normativas de privacidad en línea.
+Antes de proceder con el desarrollo y la implementación del proyecto, es crucial evaluar su viabilidad jurídica dentro del marco legal existente. Para nuestro proyecto de `Angular` con `Firebase`, es necesario revisar las leyes y regulaciones relacionadas con la protección de datos, la propiedad intelectual y el cumplimiento de las normativas de privacidad en línea.
 
 ### Cumplimiento de Normativas:
 Nos comprometemos a garantizar el cumplimiento de todas las normativas legales y regulaciones pertinentes en cada etapa del proyecto. Esto incluye el cumplimiento de la Ley de Protección de Datos Personales y cualquier legislación local o internacional aplicable en materia de privacidad y seguridad de datos.
