@@ -22,6 +22,10 @@ Lo que supone un total de 374€. La cuantía es baja pero está asociada a la s
 
 En contraposición se deben tener en cuenta los precios en este caso del hosting de la aplicación. Tras revisar diferentes variables se ha decantado por [swhosting](https://www.swhosting.com/es/hosting). Y de todos los planes se ha elegido el plus. Lo que supone un gasto de 17.88€ durante el primer año y 22,8€ para los años consecuentes.
 
+$Total = 1 año → 374 (ingresos) - 17.88 (gastos) = 356,12€$ 
+
+$Total > 1 año → 748 (ingresos) - 22,8 (gastos) = 725,2€$
+
 Sin tener en cuenta la mano de obra ya que es un proyecto personal a pequeña escala. El proyecto aparentemente es viable economicamente.
 
 
